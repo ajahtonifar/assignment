@@ -1,0 +1,88 @@
+/* General page styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Form container */
+#box {
+  background: white;
+  width: 350px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Heading */
+#box h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Input fields */
+#box input[type="text"],
+#box input[type="password"] {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+}
+
+/* Input focus */
+#box input:focus {
+  border-color: #007bff;
+}
+
+/* Submit button */
+#box input[type="submit"] {
+  width: 100%;
+  padding: 13px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Button hover */
+#box input[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Links */
+#box a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+#box a:hover {
+  text-decoration: underline;
+}
+
+/* Error messages */
+#box p {
+  margin-bottom: 15px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 400px) {
+  #box {
+    width: 90%;
+    padding: 25px;
+  }
+}
